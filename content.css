@@ -1,0 +1,76 @@
+
+      *{
+        margin: 0;
+        padding: 0;
+      }
+      body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+             background-image: url(backgroundimg.jpg);
+             background-attachment: fixed;
+
+        }
+        
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Search Bar */
+       #searchBox {
+            display: block;
+            margin: 0 auto 20px auto;
+         padding: 12px;
+            width: 80%;
+        max-width: 600px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: 1px solid #aaa;
+        }
+.book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+         margin: auto;
+        }
+
+        .book-card {
+            background: wheat;
+            padding: 15px;
+         border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .book-card:hover {
+            transform: scale(1.04);
+            box-shadow: 0 5px 15px black;
+        }
+
+        .book-card img {
+            width: 100%;
+          height: 300px;
+            object-fit:scale-down;
+            border-radius: 10px;
+        }
+
+        .book-card a {
+          display: block;
+            margin-top: 12px;
+         padding: 10px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .book-card a:hover {
+            background: #0056b3;
+        } 
+        

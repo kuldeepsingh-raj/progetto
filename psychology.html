@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Books Library</title>
+    <link rel="stylesheet" href="content.css">
+
+  
+</head>
+<body>
+
+    <h1>Psychology Library Hub</h1>
+
+    <input type="text" id="searchBox" placeholder="Search books..." onkeyup="searchBooks()" />
+
+    <div class="book-grid" id="bookGrid">
+
+        <!-- SAMPLE BOOK 1 -->
+        <div class="book-card">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3dNDjL2RQIkPqUoHbOhJz2xg40HdryZISclh1AVo_oUXhvGvS" alt="Book Cover"  />
+            <a href="http://fop86.com/Rich%20Dad%20Poor%20Dad/Rich%20Dad%20Poor%20Dad.pdf" target="_blank">Rich dad Poor dad</a>
+        </div>
+
+        <!-- SAMPLE BOOK 2 -->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/817HaeblezL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover" />
+            <a href="https://dn790007.ca.archive.org/0/items/atomic-habits-pdfdrive/Atomic%20habits%20%28%20PDFDrive%20%29.pdf" target="_blank">Atomic-Habits</a>
+        </div>
+
+    <!--Sample book3-->
+        <div class="book-card">
+            <img src="https://www.eourmart.com/cdn/shop/products/gita.webp?v=1675680091" alt="Book Cover" />
+            <a href="https://ignca.gov.in/Asi_data/279.pdf" target="_blank">Bhagavad Geeta</a>
+        </div>
+        <!--sample book 4-->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/61IxJuRI39L._AC_UF1000,1000_QL80_.jpg" alt="Book Cover" />
+            <a href="https://apex.oracle.com/pls/apex/lonestar/r/files/static/v13Y/Think-And-Grow-Rich_2011-06.pdf" target="_blank">Thin-and-Think-And-Grow-Rich</a>
+        </div>
+        <!--sample book 5-->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/71rmHeQeuRL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover" />
+            <a href="https://icrrd.com/public/media/01-11-2020-212827The%207%20Habits%20of%20Highly%20Effective%20People.pdf" target="_blank">The-7-Habits-of-Highly-Effective-People</a>
+        </div>
+        <!--sample book 6-->
+        <div class="book-card">
+            <img src="https://m.media-amazon.com/images/I/81gTwYAhU7L.jpg" alt="Book Cover" />
+            <a href="https://jai-bharat.in/ebooks/fiction/General_Novels/the-power-of-your-subconscious-mind.pdf" target="_blank">The Power of Subconscious Mind</a>
+        </div>
+        <!--sample book 7-->
+        <div class="book-card">
+            <img src="https://osu-wams-blogs-uploads.s3.amazonaws.com/blogs.dir/7696/files/2024/01/marcus-arelius-meditations-pic.jpg" alt="Book Cover" />
+            <a href="https://www.maximusveritas.com/wp-content/uploads/2017/09/Marcus-Aurelius-Meditations.pdf" target="_blank">Meditations — Marcus Aurelius</a>
+        </div>
+        
+        
+
+    </div>
+
+    <script>
+        function searchBooks() {
+            const input = document.getElementById('searchBox').value.toLowerCase();
+            const cards = document.querySelectorAll('.book-card');
+
+            cards.forEach(card => {
+                const title = card.querySelector('a').innerText.toLowerCase();
+                card.style.display = title.includes(input) ? 'block' : 'none';
+            });
+        }
+    </script>
+
+</body>
+</html>

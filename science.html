@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Books Library</title>
+    <link rel="stylesheet" href="content.css">
+
+  
+</head>
+<body>
+
+    <h1>Science Library Hub</h1>
+
+    <input type="text" id="searchBox" placeholder="Search books..." onkeyup="searchBooks()" />
+
+    <div class="book-grid" id="bookGrid">
+
+        <!-- SAMPLE BOOK 1 -->
+        <div class="book-card">
+            <img src="https://neildegrassetyson.com/wp-content/uploads/2022/11/2013-12-cosmos.jpg" alt="bookcover">           
+            <a href="https://www.arvindguptatoys.com/arvindgupta/sagancosmos.pdf" target="_blank">COSMOS</a>
+        </div>
+
+        <!-- SAMPLE BOOK 2 -->
+        <div class="book-card">
+            <img src="https://imgv2-2-f.scribdassets.com/img/document/553588447/original/e5f43e3b2c/1?v=1" alt="bookcover">           
+            <a href="https://www.fisica.net/relatividade/stephen_hawking_a_brief_history_of_time.pdf" target="_blank">A Brief History of Time</a>
+        </div>
+
+    <!--Sample book3-->
+        <div class="book-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhRj7CVaQebacrtHmzMliMVmkDHOApgl6_g&s" alt="Book Cover" />
+            <a href="https://cdn.bookey.app/files/pdf/book/en/the-magic-of-reality.pdf" target="_blank">The Magic of Reality</a>
+        </div>
+        <!--sample book 4-->
+        <div class="book-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj6sbZ2sYlVsu6RwZOTUI-gG9lgmwOgDxx-g&s" alt="Book Cover" />
+            <a href="http://mrparsonchem.weebly.com/uploads/4/2/3/9/42399863/the_disappearing_spoon_-_sam_keene.pdf" target="_blank">The Disappearing Spoon</a>
+        </div>
+        
+
+
+    </div>
+
+    <script>
+        function searchBooks() {
+            const input = document.getElementById('searchBox').value.toLowerCase();
+            const cards = document.querySelectorAll('.book-card');
+
+            cards.forEach(card => {
+                const title = card.querySelector('a').innerText.toLowerCase();
+                card.style.display = title.includes(input) ? 'block' : 'none';
+            });
+        }
+    </script>
+
+</body>
+</html>
